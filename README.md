@@ -18,8 +18,9 @@
 <td width="140" align="center"><img src="assets/images/targaryen/targerian.png" alt="Crimson crest" width="110"/></td>
 <td>
 
- Software Developer based in Sevilla, Spain, holding a CFGS in Multiplatform Application Development (DAM), a Specialization Course in Video Game Development, and practical training in Web Application Development (DAW) and Cybersecurity. <br>
- Currently focused on clean software architectures (MVVM, Hexagonal, MVC), backend services with Java & Spring Boot, native Android development in Kotlin, containerized deployments with Docker, and defensive/offensive security practices.
+Software developer based in **Sevilla, Spain**. I hold a Higher Technician qualification in Multiplatform Application Development (DAM), a specialization in Video Game Development, and additional training in Web Application Development (DAW) and Cybersecurity.
+
+My work and learning interests include **Java, Kotlin, Android, backend development, software architecture, Docker, and cybersecurity**. I enjoy building practical tools, exploring new technologies, and improving the quality and maintainability of software.
 
 </td>
 </tr>
@@ -76,18 +77,28 @@
 
 <table>
 <tr>
-<td><a href="https://github.com/aernestolopez/BatteryWidget"><img src="assets/cards/batterywidget.svg" alt="BatteryWidget repository card" width="420"/></a></td>
-<td><a href="https://github.com/aernestolopez/Gasolina"><img src="assets/cards/gasolina.svg" alt="Gasolina repository card" width="420"/></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/aernestolopez/Asistente"><img src="assets/cards/asistente.svg" alt="Asistente repository card" width="420"/></a></td>
-<td><a href="https://github.com/aernestolopez/HLC"><img src="assets/cards/hlc.svg" alt="HLC repository card" width="420"/></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/aernestolopez/SimonDice"><img src="assets/cards/simondice.svg" alt="SimonDice repository card" width="420"/></a></td>
-<td></td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/aernestolopez/BatteryWidget"><img src="assets/cards/batterywidget.svg" alt="BatteryWidget project card" width="100%"/></a>
+
+**BatteryWidget · Kotlin / Android**
+
+A minimalist home-screen widget that displays the battery levels of an Android phone and connected Bluetooth headphones. Uses Android widget APIs, broadcast receivers, and dynamically generated battery arcs.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/aernestolopez/Gasolina"><img src="assets/cards/gasolina.svg" alt="GasoPrice project card" width="100%"/></a>
+
+**GasoPrice · JavaScript**
+
+A lightweight web app for comparing fuel prices in Spain using live data. Includes filters by municipality, station brand, and fuel type, plus a short-lived local cache to reduce requests.
+
+</td>
 </tr>
 </table>
+
+Explore the rest of my work in the [27 public repositories](https://github.com/aernestolopez?tab=repositories).
 
 <div align="center"><img src="assets/separators/github-statistics.svg" alt="GitHub Statistics" width="100%"/></div>
 

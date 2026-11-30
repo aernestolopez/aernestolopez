@@ -15,7 +15,7 @@
 
 <table>
 <tr>
-<td width="140" align="center"><img src="assets/images/targaryen/crest.svg" alt="Crimson crest" width="110"/></td>
+<td width="140" align="center"><img src="assets/images/targaryen/targerian.png" alt="Crimson crest" width="110"/></td>
 <td>
 
  Software Developer based in Sevilla, Spain, holding a CFGS in Multiplatform Application Development (DAM), a Specialization Course in Video Game Development, and practical training in Web Application Development (DAW) and Cybersecurity. <br>
@@ -105,7 +105,7 @@
 <a href="https://github.com/aernestolopez"><img src="https://img.shields.io/badge/GitHub-aernestolopez-0B0B0D?style=for-the-badge&logo=github&logoColor=B89A5A&labelColor=0B0B0D" alt="GitHub"/></a>
 
 <br/><br/>
-<img src="assets/images/stark/crest.svg" alt="Winter crest" width="48"/>
+<img src="assets/images/stark/stark.png" alt="Winter crest" width="96"/>
 <img src="assets/separators/divider.svg" alt="" width="60%"/>
 
 </div>

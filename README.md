@@ -18,9 +18,8 @@
 <td width="140" align="center"><img src="assets/images/targaryen/crest.svg" alt="Crimson crest" width="110"/></td>
 <td>
 
-Developer working across **web, mobile and desktop**. My public repositories span Kotlin, JavaScript, Python, PHP, Java and C#, including an app that monitors the battery of Bluetooth headphones.
-
-I also work with graphic and design tools (Illustrator, Photoshop, Inkscape, GIMP, Aseprite, Canva), which I bring into the interfaces I build.
+ Software Developer based in Sevilla, Spain, holding a CFGS in Multiplatform Application Development (DAM), a Specialization Course in Video Game Development, and practical training in Web Application Development (DAW) and Cybersecurity. <br>
+ Currently focused on clean software architectures (MVVM, Hexagonal, MVC), backend services with Java & Spring Boot, native Android development in Kotlin, containerized deployments with Docker, and defensive/offensive security practices.
 
 </td>
 </tr>

@@ -1,4 +1,112 @@
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Bulma](https://img.shields.io/badge/bulma-00D0B1?style=for-the-badge&logo=bulma&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=#7D929E) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+<div align="center">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="assets/banners/profile-banner.svg" alt="AERNESTOLOPEZ — Developer. Dragon in flight over a dark mountain range and castle." width="100%"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/antonio-ernesto-lópez-hurtado-b60336257/"><img src="https://img.shields.io/badge/LinkedIn-0B0B0D?style=for-the-badge&logo=linkedin&logoColor=B89A5A&labelColor=0B0B0D" alt="LinkedIn"/></a>
+<a href="https://github.com/aernestolopez?tab=repositories"><img src="https://img.shields.io/badge/Repositories-27-0B0B0D?style=for-the-badge&logo=github&logoColor=B89A5A&labelColor=740D16" alt="27 public repositories"/></a>
+
+<img src="assets/separators/divider.svg" alt="" width="70%"/>
+
+</div>
+
+<div align="center"><img src="assets/separators/about-me.svg" alt="About Me" width="100%"/></div>
+
+<table>
+<tr>
+<td width="140" align="center"><img src="assets/images/targaryen/crest.svg" alt="Crimson crest" width="110"/></td>
+<td>
+
+Developer working across **web, mobile and desktop**. My public repositories span Kotlin, JavaScript, Python, PHP, Java and C#, including an app that monitors the battery of Bluetooth headphones.
+
+I also work with graphic and design tools (Illustrator, Photoshop, Inkscape, GIMP, Aseprite, Canva), which I bring into the interfaces I build.
+
+</td>
+</tr>
+</table>
+
+<div align="center"><img src="assets/separators/technologies-skills.svg" alt="Technologies &amp; Skills" width="100%"/></div>
+
+<table>
+<tr>
+<td width="190" valign="middle"><sub><b>PROGRAMMING LANGUAGES</b></sub></td>
+<td>
+<img src="https://img.shields.io/badge/C%23-0B0B0D?style=for-the-badge&logo=csharp&logoColor=B89A5A&labelColor=0B0B0D" alt="C#"/> <img src="https://img.shields.io/badge/Dart-0B0B0D?style=for-the-badge&logo=dart&logoColor=B89A5A&labelColor=0B0B0D" alt="Dart"/> <img src="https://img.shields.io/badge/Java-0B0B0D?style=for-the-badge&logo=openjdk&logoColor=B89A5A&labelColor=0B0B0D" alt="Java"/> <img src="https://img.shields.io/badge/JavaScript-0B0B0D?style=for-the-badge&logo=javascript&logoColor=B89A5A&labelColor=0B0B0D" alt="JavaScript"/> <img src="https://img.shields.io/badge/C%2B%2B-0B0B0D?style=for-the-badge&logo=cplusplus&logoColor=B89A5A&labelColor=0B0B0D" alt="C++"/> <img src="https://img.shields.io/badge/PHP-0B0B0D?style=for-the-badge&logo=php&logoColor=B89A5A&labelColor=0B0B0D" alt="PHP"/> <img src="https://img.shields.io/badge/Python-0B0B0D?style=for-the-badge&logo=python&logoColor=B89A5A&labelColor=0B0B0D" alt="Python"/> <img src="https://img.shields.io/badge/TypeScript-0B0B0D?style=for-the-badge&logo=typescript&logoColor=B89A5A&labelColor=0B0B0D" alt="TypeScript"/> <img src="https://img.shields.io/badge/Kotlin-0B0B0D?style=for-the-badge&logo=kotlin&logoColor=B89A5A&labelColor=0B0B0D" alt="Kotlin"/>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><sub><b>FRONTEND</b></sub></td>
+<td>
+<img src="https://img.shields.io/badge/HTML5-0B0B0D?style=for-the-badge&logo=html5&logoColor=B89A5A&labelColor=0B0B0D" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-0B0B0D?style=for-the-badge&logo=css3&logoColor=B89A5A&labelColor=0B0B0D" alt="CSS3"/> <img src="https://img.shields.io/badge/Bootstrap-0B0B0D?style=for-the-badge&logo=bootstrap&logoColor=B89A5A&labelColor=0B0B0D" alt="Bootstrap"/> <img src="https://img.shields.io/badge/Bulma-0B0B0D?style=for-the-badge&logo=bulma&logoColor=B89A5A&labelColor=0B0B0D" alt="Bulma"/> <img src="https://img.shields.io/badge/Chart.js-0B0B0D?style=for-the-badge&logo=chartdotjs&logoColor=B89A5A&labelColor=0B0B0D" alt="Chart.js"/>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><sub><b>BACKEND</b></sub></td>
+<td>
+<img src="https://img.shields.io/badge/Node.js-0B0B0D?style=for-the-badge&logo=nodedotjs&logoColor=B89A5A&labelColor=0B0B0D" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-0B0B0D?style=for-the-badge&logo=express&logoColor=B89A5A&labelColor=0B0B0D" alt="Express"/> <img src="https://img.shields.io/badge/Apache-0B0B0D?style=for-the-badge&logo=apache&logoColor=B89A5A&labelColor=0B0B0D" alt="Apache"/>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><sub><b>DATABASES</b></sub></td>
+<td>
+<img src="https://img.shields.io/badge/MySQL-0B0B0D?style=for-the-badge&logo=mysql&logoColor=B89A5A&labelColor=0B0B0D" alt="MySQL"/> <img src="https://img.shields.io/badge/MariaDB-0B0B0D?style=for-the-badge&logo=mariadb&logoColor=B89A5A&labelColor=0B0B0D" alt="MariaDB"/> <img src="https://img.shields.io/badge/PostgreSQL-0B0B0D?style=for-the-badge&logo=postgresql&logoColor=B89A5A&labelColor=0B0B0D" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/SQLite-0B0B0D?style=for-the-badge&logo=sqlite&logoColor=B89A5A&labelColor=0B0B0D" alt="SQLite"/> <img src="https://img.shields.io/badge/MongoDB-0B0B0D?style=for-the-badge&logo=mongodb&logoColor=B89A5A&labelColor=0B0B0D" alt="MongoDB"/> <img src="https://img.shields.io/badge/Firebase-0B0B0D?style=for-the-badge&logo=firebase&logoColor=B89A5A&labelColor=0B0B0D" alt="Firebase"/>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><sub><b>FRAMEWORKS</b></sub></td>
+<td>
+<img src="https://img.shields.io/badge/Flutter-0B0B0D?style=for-the-badge&logo=flutter&logoColor=B89A5A&labelColor=0B0B0D" alt="Flutter"/>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><sub><b>TOOLS &amp; PLATFORMS</b></sub></td>
+<td>
+<img src="https://img.shields.io/badge/NPM-0B0B0D?style=for-the-badge&logo=npm&logoColor=B89A5A&labelColor=0B0B0D" alt="NPM"/> <img src="https://img.shields.io/badge/Postman-0B0B0D?style=for-the-badge&logo=postman&logoColor=B89A5A&labelColor=0B0B0D" alt="Postman"/> <img src="https://img.shields.io/badge/Trello-0B0B0D?style=for-the-badge&logo=trello&logoColor=B89A5A&labelColor=0B0B0D" alt="Trello"/> <img src="https://img.shields.io/badge/Adobe%20Illustrator-0B0B0D?style=for-the-badge&logo=adobeillustrator&logoColor=B89A5A&labelColor=0B0B0D" alt="Adobe Illustrator"/> <img src="https://img.shields.io/badge/Adobe%20Photoshop-0B0B0D?style=for-the-badge&logo=adobephotoshop&logoColor=B89A5A&labelColor=0B0B0D" alt="Adobe Photoshop"/> <img src="https://img.shields.io/badge/Aseprite-0B0B0D?style=for-the-badge&logo=aseprite&logoColor=B89A5A&labelColor=0B0B0D" alt="Aseprite"/> <img src="https://img.shields.io/badge/Canva-0B0B0D?style=for-the-badge&logo=canva&logoColor=B89A5A&labelColor=0B0B0D" alt="Canva"/> <img src="https://img.shields.io/badge/GIMP-0B0B0D?style=for-the-badge&logo=gimp&logoColor=B89A5A&labelColor=0B0B0D" alt="GIMP"/> <img src="https://img.shields.io/badge/Inkscape-0B0B0D?style=for-the-badge&logo=inkscape&logoColor=B89A5A&labelColor=0B0B0D" alt="Inkscape"/>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><sub><b>DEVOPS &amp; CLOUD</b></sub></td>
+<td>
+<img src="https://img.shields.io/badge/Docker-0B0B0D?style=for-the-badge&logo=docker&logoColor=B89A5A&labelColor=0B0B0D" alt="Docker"/> <img src="https://img.shields.io/badge/Firebase-0B0B0D?style=for-the-badge&logo=firebase&logoColor=B89A5A&labelColor=0B0B0D" alt="Firebase"/>
+</td>
+</tr>
+</table>
+
+<div align="center"><img src="assets/separators/featured-projects.svg" alt="Featured Projects" width="100%"/></div>
+
+<table>
+<tr>
+<td><a href="https://github.com/aernestolopez/BatteryWidget"><img src="assets/cards/batterywidget.svg" alt="BatteryWidget repository card" width="420"/></a></td>
+<td><a href="https://github.com/aernestolopez/Gasolina"><img src="assets/cards/gasolina.svg" alt="Gasolina repository card" width="420"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/aernestolopez/Asistente"><img src="assets/cards/asistente.svg" alt="Asistente repository card" width="420"/></a></td>
+<td><a href="https://github.com/aernestolopez/HLC"><img src="assets/cards/hlc.svg" alt="HLC repository card" width="420"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/aernestolopez/SimonDice"><img src="assets/cards/simondice.svg" alt="SimonDice repository card" width="420"/></a></td>
+<td></td>
+</tr>
+</table>
+
+<div align="center"><img src="assets/separators/github-statistics.svg" alt="GitHub Statistics" width="100%"/></div>
+
+<div align="center">
+
+<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=aernestolopez&background=0B0B0D&border=3B080D&ring=B89A5A&fire=740D16&currStreakNum=E8EDF2&currStreakLabel=B89A5A&sideNums=E8EDF2&sideLabels=777D85&dates=777D85"/>
+
+</div>
+
+<div align="center"><img src="assets/separators/contact.svg" alt="Contact" width="100%"/></div>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/antonio-ernesto-lópez-hurtado-b60336257/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B0B0D?style=for-the-badge&logo=linkedin&logoColor=B89A5A&labelColor=0B0B0D" alt="LinkedIn"/></a>
+<a href="https://github.com/aernestolopez"><img src="https://img.shields.io/badge/GitHub-aernestolopez-0B0B0D?style=for-the-badge&logo=github&logoColor=B89A5A&labelColor=0B0B0D" alt="GitHub"/></a>
+
+<br/><br/>
+<img src="assets/images/stark/crest.svg" alt="Winter crest" width="48"/>
+<img src="assets/separators/divider.svg" alt="" width="60%"/>
+
+</div>
